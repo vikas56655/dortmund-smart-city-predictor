@@ -10,7 +10,7 @@
 
 1. **Air quality timeline** — historical modeled hourly concentrations and future CAMS projection.
 2. **Pollutant comparison** — PM2.5, PM10, NO₂, O₃ on aligned timestamps.
-3. **Daily concentration profile** — local day-of-week average pollutant concentration.
+3. **Daily concentration profile** — average concentration per Dortmund-local calendar date over the last 168 hours.
 4. **Hourly heatmap** — PM2.5 by Dortmund-local hour and day.
 5. **Weather correlation** — weather and air quality co-evolution, clearly labeling weather-source estimates.
 6. **Forecast trajectory** — upcoming modeled CAMS pollution levels against recent hours.
