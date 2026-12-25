@@ -6,7 +6,7 @@
 
 > **Data integrity:** The public dashboard currently visualizes *Open-Meteo/Copernicus CAMS modeled air-quality estimates and provider forecasts*, not UBA/LANUK ground-station observations. Its forward-looking curve is a **CAMS forecast**, not an output from the repository's XGBoost model. The XGBoost experiment runs separately and must be trained/evaluated before any performance claim. No synthetic observations or fabricated benchmark scores are shown.
 
-## Dashboard — six interactive analyses
+## Dashboard — six interactive analyses and a map
 
 1. **Air quality timeline** — historical modeled hourly concentrations and future CAMS projection.
 2. **Pollutant comparison** — PM2.5, PM10, NO₂, O₃ on aligned timestamps.
